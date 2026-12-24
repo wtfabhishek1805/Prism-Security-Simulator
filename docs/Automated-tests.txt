@@ -1,0 +1,27 @@
+test_changed_volume_and_bad_build_refused (test_deploy.DeploymentTests.test_changed_volume_and_bad_build_refused) ... ok
+test_corrupt_readback_fails (test_deploy.DeploymentTests.test_corrupt_readback_fails) ... ok
+test_declines_symbolic_link (test_deploy.DeploymentTests.test_declines_symbolic_link) ... ok
+test_old_usb_exe_is_untouched (test_deploy.DeploymentTests.test_old_usb_exe_is_untouched) ... ok
+test_preconfirmed_e_only (test_deploy.DeploymentTests.test_preconfirmed_e_only) ... ok
+test_preserves_existing_file (test_deploy.DeploymentTests.test_preserves_existing_file) ... ok
+test_rejects_fixed_drive_before_inspection (test_deploy.DeploymentTests.test_rejects_fixed_drive_before_inspection) ... ok
+test_validate_letter (test_deploy.DeploymentTests.test_validate_letter) ... ok
+test_verified_only_file (test_deploy.DeploymentTests.test_verified_only_file) ... ok
+test_1000_automatic_restarts_and_release (test_engine.SimulationTests.test_1000_automatic_restarts_and_release) ... ok
+test_long_suspend_skips_missed_cycles_without_catching_up (test_engine.SimulationTests.test_long_suspend_skips_missed_cycles_without_catching_up) ... ok
+test_progress_and_fictional_counts (test_engine.SimulationTests.test_progress_and_fictional_counts) ... ok
+test_time_and_unsupported_platform (test_engine.SimulationTests.test_time_and_unsupported_platform) ... ok
+test_checksum (test_release.ReleaseTests.test_checksum) ... ok
+test_deployer_separate_from_simulator (test_release.ReleaseTests.test_deployer_separate_from_simulator) ... ok
+test_resources_and_archive (test_release.ReleaseTests.test_resources_and_archive) ... ok
+test_windows_startup_dependencies (test_release.ReleaseTests.test_windows_startup_dependencies)
+Regression for the Windows 'ordinal 380' failure before Python startup. ... ok
+test_ordinary_close_and_unrelated_keys (test_ui.InterfaceTests.test_ordinary_close_and_unrelated_keys) ... ok
+test_renderer_and_assets (test_ui.InterfaceTests.test_renderer_and_assets) ... ok
+test_shortcut_every_stage (test_ui.InterfaceTests.test_shortcut_every_stage) ... ok
+test_timer_ticks_and_restarts (test_ui.InterfaceTests.test_timer_ticks_and_restarts) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 5.354s
+
+OK
